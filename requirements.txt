@@ -1,0 +1,7 @@
+flask
+numpy
+nibabel
+scikit-image
+tensorflow
+tflearn
+werkzeug
